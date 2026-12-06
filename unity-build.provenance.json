@@ -6,8 +6,8 @@
   },
   "outcome": "success",
   "exitCode": 0,
-  "startedAt": "2026-12-01T15:46:15.415Z",
-  "endedAt": "2026-12-01T15:48:13.374Z",
+  "startedAt": "2026-12-06T11:00:01.458Z",
+  "endedAt": "2026-12-06T11:02:08.408Z",
   "editor": {
     "version": "6000.6.9f1",
     "changeset": "8c45277fb9c5",
@@ -17,11 +17,11 @@
     "target": "WebGL",
     "executeMethod": "WebOptimizer.BuildWebGLHeadless",
     "outputPath": "Builds/WebGL",
-    "logFile": "Logs/webgl-build-30d8f55.log"
+    "logFile": "Logs/webgl-build-dd4a1a1.log"
   },
   "source": {
     "vcs": "git",
-    "revision": "30d8f55585bea59fa0107c4f3513eada3b32a38f",
+    "revision": "dd4a1a1c5697eb56da86827de1029a4dfaa0a553",
     "dirty": false
   },
   "packages": {
